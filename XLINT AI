@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XLINT Labs | Build What's Next</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#080d19;color:white}
+header{padding:25px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #253047}
+.logo{font-size:27px;font-weight:bold;color:#62e6ff}
+nav a{color:white;text-decoration:none;margin-left:20px}
+.hero{text-align:center;padding:110px 20px 90px}
+.tag{color:#62e6ff;letter-spacing:3px;font-size:13px}
+h1{font-size:clamp(42px,8vw,75px);margin:25px 0}
+h1 span{color:#62e6ff}
+.hero p{color:#b7c1d3;line-height:1.8;max-width:650px;margin:auto}
+.btn{display:inline-block;margin-top:30px;background:#62e6ff;color:#080d19;padding:15px 28px;border-radius:8px;text-decoration:none;font-weight:bold}
+section{padding:65px 8%;text-align:center}
+h2{font-size:32px;margin-bottom:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:35px}
+.card{background:#111c30;padding:30px;border:1px solid #263a54;border-radius:14px;text-align:left}
+.card h3{color:#62e6ff;margin-bottom:15px}
+.card p{color:#b7c1d3;line-height:1.7}
+footer{text-align:center;padding:35px;color:#9ba9bd;border-top:1px solid #253047}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">XLINT LABS</div>
+<nav><a href="#about">About</a><a href="#products">Products</a><a href="#contact">Contact</a></nav>
+</header>
+<div class="hero">
+<div class="tag">INDEPENDENT TECHNOLOGY COMPANY</div>
+<h1>Build <span>What's Next.</span></h1>
+<p>XLINT Labs is building innovative software products designed to solve real problems and make technology more useful for everyone.</p>
+<a class="btn" href="#products">Explore Our Vision</a>
+</div>
+<section id="about">
+<h2>Our Mission</h2>
+<p>We believe great technology should start with great ideas. Our mission is to create useful, accessible and intelligent software.</p>
+</section>
+<section id="products">
+<h2>What We're Building</h2>
+<div class="cards">
+<div class="card"><h3>AI Technology</h3><p>Exploring practical artificial intelligence tools.</p></div>
+<div class="card"><h3>Smart Software</h3><p>Creating software that simplifies everyday work.</p></div>
+<div class="card"><h3>Future Innovation</h3><p>Turning ambitious ideas into useful digital products.</p></div>
+</div>
+</section>
+<section id="contact">
+<h2>Let's Build the Future</h2>
+<p>Have an idea or want to follow our journey?</p>
+</section>
+<footer>© 2026 XLINT Labs. Built with ambition.</footer>
+</body>
+</html>
